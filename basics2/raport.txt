@@ -1,0 +1,3 @@
+Konto: admin | Hasło jest bezpieczne!
+Konto: test | Hasło odrzucone. Powód: Zbyt krótkie (minimum 8 znaków)
+Konto: audytor | Hasło odrzucone. Powód: Brak znaku specjalnego (! lub @)
