@@ -1,0 +1,7 @@
+--- RAPORT Z INCYDENTÓW ---
+[!] WARNING z IP: 192.168.1.15 | Szczegóły: Nieudana autoryzacja
+[!] CRITICAL z IP: 10.0.5.99 | Szczegóły: Proba wstrzykniecia SQL
+[!] CRITICAL z IP: 10.0.5.99 | Szczegóły: Skanowanie portow
+------------------------------
+OSTATECZNY POZIOM ZAGROŻENIA: 23 pkt.
+[DEBUG] Adres pamięci błędu: 0x7FFCC5A01164
